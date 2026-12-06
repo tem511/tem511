@@ -10,8 +10,8 @@ I build and operate production web systems, real-time data ingestion pipelines, 
 | System | Stack | Architecture & Engineering Scope |
 | :--- | :--- | :--- |
 | **DNprospect.com** *(Live)* | TypeScript, SQL, Data Pipelines | Free market-intelligence SaaS built for domain investors. Ingests and correlates search volume metrics with local economic indicators to surface high-value geo-targeted and exact-match domains. *(Core private)* |
-| **PushNotificationV1.0.0** *(Private)* | JavaScript, Service Workers | Browser web-push infrastructure engineered to capture site visitors, manage subscriber tokens, and deliver low-latency automated notifications at scale. |
-| **Maildrop** *(Private)* | JavaScript, HTML5, Mail Systems | Custom temporary email engine built for instant disposable inbox provisioning, real-time inbound mail handling, and automated message routing. |
+| **WebPush Delivery Engine** *(Private)* | JavaScript, Service Workers | Browser web-push infrastructure engineered to capture site visitors, manage subscriber tokens, and deliver low-latency automated notifications at scale. |
+| **Ephemeral Mail Relay** *(Private)* | JavaScript, HTML5, Mail Systems | Custom temporary email engine built for instant disposable inbox provisioning, real-time inbound mail handling, and automated message routing. |
 | **Akhbar3.com** *(Live)* | Astro, Real-Time Ingestion | Automated news platform driven by a custom real-time ingestion engine that fetches, parses, and publishes breaking news and media assets instantaneously on a fast, SEO-first architecture. |
 
 ---
